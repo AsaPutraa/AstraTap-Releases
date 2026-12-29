@@ -1,7 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "3.9.3",
-  "url": "https://github.com/AsaPutraa/AstraTap-Releases/releases/download/v3.9.3/AstraTap-3.9.3.apk",
-  "sha256": "78c39b6aa494ba8eddfc75fc515f2b5e88c9d4f9c98a3411095bbbb1d340bac1",
-  "notes": "In-app update, NTP anti-spike, status NTP di header"
+  "enabled": true,
+  "message": "Aplikasi ini telah dinonaktifkan oleh pemilik.",
+  "minVersionCode": 0,
+  "offlineGraceHours": 72,
+  "versionCode": 45,
+  "versionName": "3.9.4",
+  "url": "https://github.com/AsaPutraa/AstraTap-Releases/releases/download/v3.9.4/AstraTap-3.9.4.apk",
+  "sha256": "d02f58baa0230b51a5bad3dee1c8d253b8160515c28ffca97b3d0f0ee420d182",
+  "notes": "Remote kill-switch & force update"
 }
