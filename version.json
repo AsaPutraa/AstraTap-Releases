@@ -1,0 +1,7 @@
+{
+  "versionCode": 44,
+  "versionName": "3.9.3",
+  "url": "https://github.com/AsaPutraa/AstraTap-Releases/releases/download/v3.9.3/AstraTap-3.9.3.apk",
+  "sha256": "78c39b6aa494ba8eddfc75fc515f2b5e88c9d4f9c98a3411095bbbb1d340bac1",
+  "notes": "In-app update, NTP anti-spike, status NTP di header"
+}
