@@ -3,9 +3,9 @@
   "message": "Aplikasi ini telah dinonaktifkan oleh pemilik.",
   "minVersionCode": 0,
   "offlineGraceHours": 0,
-  "versionCode": 45,
-  "versionName": "3.9.4",
-  "url": "https://github.com/AsaPutraa/AstraTap-Releases/releases/download/v3.9.4/AstraTap-3.9.4.apk",
-  "sha256": "d02f58baa0230b51a5bad3dee1c8d253b8160515c28ffca97b3d0f0ee420d182",
-  "notes": "Remote kill-switch & force update"
+  "versionCode": 46,
+  "versionName": "3.9.5",
+  "url": "https://github.com/AsaPutraa/AstraTap-Releases/releases/download/v3.9.5/AstraTap-3.9.5.apk",
+  "sha256": "95561f9676b88e3aebf0996cfa960c6e63dcbe1b12540b44a3c2d716c81f2fef",
+  "notes": "Keep-Best NTP & sync pil+toast seketika"
 }
