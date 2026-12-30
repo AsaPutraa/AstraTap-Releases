@@ -2,7 +2,7 @@
   "enabled": true,
   "message": "Aplikasi ini telah dinonaktifkan oleh pemilik.",
   "minVersionCode": 0,
-  "offlineGraceHours": 72,
+  "offlineGraceHours": 0,
   "versionCode": 45,
   "versionName": "3.9.4",
   "url": "https://github.com/AsaPutraa/AstraTap-Releases/releases/download/v3.9.4/AstraTap-3.9.4.apk",
